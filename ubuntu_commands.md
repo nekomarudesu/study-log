@@ -13,3 +13,5 @@ ZjLjTmM6FvvyRnrb2rfNWOZOTa6ip5If
 Bandit Level1攻略。特殊な名前(-など）のファイルは、パス（./)を指定しないとコマンドが誤認する場合がある。
 "cat ./-" このコマンドでパスワードを確認することができた。263JGJPfgU6LtdEvgfWU1XP5yac29mFx
 
+Bandit Level2攻略。「-(ハイフン)」で始まるファイル名をそのままcatしようとすると、プログラムが「これはファイル名ではなく、特別な設定（オプション）だ」と勘違いしてエラーになる。そこで、./(この場所にある、という意味）を先頭につけることで、「これはオプションじゃなくてファイル名だ」と明示的に教える必要がある。
+"cat ./"--spaces in this filename--"　このコマンドで実行することができた。MNk8KNH3Usiio41PRUEoDFPqfxLPlSmx
