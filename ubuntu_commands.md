@@ -7,4 +7,5 @@ git push origin main : このコマンドでgithubに発送することができ
 
 2026/1/23
 
-
+Bandit Level0攻略。lsでファイルを確認し、catでパスワードを取得した。
+ZjLjTmM6FvvyRnrb2rfNWOZOTa6ip5If
