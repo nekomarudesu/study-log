@@ -44,3 +44,8 @@ data.txtをcatしたらバイナリコードで出力されて読めなかった
 strings data.txtで読める文字列を抽出した。
 grep "=="で"=="で始まる行を探した。
 FGUW5ilLVJrxX9kMYMmlN4MgbpfMiqey
+
+Bandit Level10攻略。 lsコマンドでdata.txtを見つけた。
+catしたらbase64データが出てきた。
+base64 -d data.txtでbase64データをデコードした。
+dtR173fZKb0RRsDFSGsg2RWnpNVj3qRr
