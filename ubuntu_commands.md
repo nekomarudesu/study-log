@@ -21,3 +21,7 @@ Bandit Level3攻略。lsコマンドをしてもなにも表示されなかっ�
 
 Bandit Level4攻略。ファイルのほとんどはバイナリデータで人間には読めない記号の羅列だった。ひとつずつcatをするのではなく、
 "file ./*"　このコマンドを実行することで、ASCII textと表示されたファイルを見つけることができた。4oQYVPkxZOOEOO5pTW81FB8j8lxXGUQw
+
+Bandit Level5攻略。inhereディレクトリには大量のフォルダがあった。その中から探すのは大変なので、findコマンドを使用した。
+"find . -size 1033c"　このコマンドを実行することで、ちょうど1033バイトのファイルを探すというコマンド。
+"cat ./file2"　このコマンドでファイル内のパスワード出力することができた。HWasnPhtq9AVKe0dmk45nxy20cvUa6EG
