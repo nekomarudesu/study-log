@@ -29,3 +29,6 @@ Bandit Level5攻略。inhereディレクトリには大量のフォルダがあ�
 Bandit Level6攻略。lsコマンドを実行しても何も表示されなかった。find / -user bandit7 -group bandit6 -size 33c というコマンドを実行することで、ユーザー”bandit7"が所有していることを表し、グループ”bandit6"が所有していることを表し、サイズが33バイトであることを表す。
 ほとんどは"Permission denied"と権限がないというエラーが起きた。一つだけエラーが表示されずにファイルパスが表示されたものがあった。
 "cat /var/lib/dpkg/info/bandit7.password"　このコマンドを実行することでパスワードが表示された。morbNTDkSW6jIlUc0ymOdMaLnOlFVAaj
+
+Bandit Level7攻略。　lsコマンドで.txtのファイルが出てきたが、テキストが膨大なものが出力された。
+"grep "millionth" data.txt"で"millionth"を含む行が表示されて、bandit8のパスワードが出力された。dfwvzFQi4mU0wfNbFOe9RoWskMLg7eEc
