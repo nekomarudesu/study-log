@@ -38,3 +38,9 @@ Bandit Level8攻略。 lsコマンドでdata.txtを見つけた。
 sortは行をソート。
 uniq -u は重複していない行だけを表示する。
 4CKMh1JI91bUIZZPXDqGanal4xvAg0JM
+
+Bandit Level9攻略。 lsコマンドでdata.txtを見つけた。
+data.txtをcatしたらバイナリコードで出力されて読めなかった。
+strings data.txtで読める文字列を抽出した。
+grep "=="で"=="で始まる行を探した。
+FGUW5ilLVJrxX9kMYMmlN4MgbpfMiqey
