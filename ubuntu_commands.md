@@ -32,3 +32,9 @@ Bandit Level6攻略。lsコマンドを実行しても何も表示されなか�
 
 Bandit Level7攻略。　lsコマンドで.txtのファイルが出てきたが、テキストが膨大なものが出力された。
 "grep "millionth" data.txt"で"millionth"を含む行が表示されて、bandit8のパスワードが出力された。dfwvzFQi4mU0wfNbFOe9RoWskMLg7eEc
+
+Bandit Level8攻略。 lsコマンドでdata.txtを見つけた。 
+"sort data.txt | uniq -u"を実行した。
+sortは行をソート。
+uniq -u は重複していない行だけを表示する。
+4CKMh1JI91bUIZZPXDqGanal4xvAg0JM
