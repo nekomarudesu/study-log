@@ -9,3 +9,7 @@ git push origin main : このコマンドでgithubに発送することができ
 
 Bandit Level0攻略。lsでファイルを確認し、catでパスワードを取得した。
 ZjLjTmM6FvvyRnrb2rfNWOZOTa6ip5If
+
+Bandit Level1攻略。特殊な名前(-など）のファイルは、パス（./)を指定しないとコマンドが誤認する場合がある。
+"cat ./-" このコマンドでパスワードを確認することができた。263JGJPfgU6LtdEvgfWU1XP5yac29mFx
+
