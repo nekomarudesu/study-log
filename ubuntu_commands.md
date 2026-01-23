@@ -49,3 +49,9 @@ Bandit Level10攻略。 lsコマンドでdata.txtを見つけた。
 catしたらbase64データが出てきた。
 base64 -d data.txtでbase64データをデコードした。
 dtR173fZKb0RRsDFSGsg2RWnpNVj3qRr
+
+Bandit Level11攻略。 lsコマンドでdata.txtを見つけた。
+catしたらROT13エンコードされたデータ出てきた。
+ROT13はアルファベットを13文字シフトする暗号らしい。
+cat data.txt | tr 'A-Za-z7 'N-ZA-Mn-za-m'した。
+7x16WNeHIi5YkIhWsfFIqoognUTyj9Q4
